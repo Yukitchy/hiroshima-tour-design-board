@@ -31,4 +31,4 @@ h2{font:900 clamp(30px,4.2vw,56px)/1.3 'Noto Serif JP','Shippori Mincho B1',seri
 const go=d=>r.scrollBy({left:d*w()});pv.onclick=()=>go(-1);nx.onclick=()=>go(1);
 addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)});
 r.addEventListener('scroll',()=>{bar.style.width=(r.scrollLeft/(r.scrollWidth-w())*100)+'%'});
-r.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&!e.target.closest('.r')){r.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});</script></body></html>
+r.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&!e.target.closest('.r')){r.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});</script><script src="cz.js" data-sel="main.rail section.p .r"></script></body></html>
